@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 22</title>
+</head>
+<body>
+    <div id="ejercicio22">
+        <h3>22. Simulador de Perfil con localStorage</h3>
+        
+        <h4>Crea tu perfil:</h4>
+        <form id="formPerfil">
+            <input type="text" id="perfilNombre" placeholder="Nombre" required><br>
+            <input type="number" id="perfilEdad" placeholder="Edad" required min="1"><br>
+            <input type="text" id="perfilPais" placeholder="País" required><br>
+            <button type="submit">Guardar Perfil</button>
+        </form>
+
+        <h4>Perfil Guardado:</h4>
+        <div id="mostrarPerfil">
+            <p>Perfil no encontrado. Por favor, guárdalo usando el formulario.</p>
+        </div>
+        
+        <p>Intenta recargar la página para ver cómo se recupera el perfil.</p>
+    </div>
+
+    <script src="e22.js"></script>
+</body>
+</html>

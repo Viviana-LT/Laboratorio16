@@ -1,0 +1,41 @@
+<style>
+    #tablaUsuarios {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+    #tablaUsuarios th, #tablaUsuarios td {
+        border: 1px solid #ccc;
+        padding: 8px;
+        text-align: left;
+    }
+    .btn-accion {
+        margin: 0 5px;
+        cursor: pointer;
+    }
+</style>
+
+<div id="ejercicio13">
+    <h3>13. Interfaz CRUD (Crear, Leer, Eliminar)</h3>
+    
+    <h4>Añadir Usuario</h4>
+    <form id="formUsuario">
+        <input type="text" id="nombreCrud" placeholder="Nombre">
+        <input type="number" id="edadCrud" placeholder="Edad">
+        <button type="submit">Añadir</button>
+    </form>
+
+    <h4>Lista de Usuarios</h4>
+    <table id="tablaUsuarios">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="cuerpoTabla">
+            </tbody>
+    </table>
+</div>
+<script src="e13.js"></script>
